@@ -1,0 +1,1202 @@
+{
+  "questions": [
+    {
+      "id": "q001",
+      "question": "Which sorting algorithm has the best average-case time complexity?",
+      "options": ["Bubble Sort", "Quick Sort", "Insertion Sort", "Selection Sort"],
+      "answer": 1,
+      "tags": {
+        "subject": "Algorithms",
+        "topic": "Sorting Algorithms",
+        "subtopic": "Time Complexity"
+      },
+      "difficulty": "medium",
+      "explanation": "Quick Sort has an average-case time complexity of O(n log n), which is better than Bubble Sort O(n²), Insertion Sort O(n²), and Selection Sort O(n²).",
+      "source": "static"
+    },
+    {
+      "id": "q002",
+      "question": "Which sorting algorithm is most efficient for nearly sorted data?",
+      "options": ["Merge Sort", "Quick Sort", "Insertion Sort", "Heap Sort"],
+      "answer": 2,
+      "tags": {
+        "subject": "Algorithms",
+        "topic": "Sorting Algorithms",
+        "subtopic": "Best Case Scenarios"
+      },
+      "difficulty": "medium",
+      "explanation": "Insertion Sort has a best-case time complexity of O(n) for nearly sorted data, making it very efficient in such scenarios.",
+      "source": "static"
+    },
+    {
+      "id": "q003",
+      "question": "Which sorting algorithm is guaranteed to have O(n log n) worst-case time complexity?",
+      "options": ["Quick Sort", "Merge Sort", "Heap Sort", "Shell Sort"],
+      "answer": 1,
+      "tags": {
+        "subject": "Algorithms",
+        "topic": "Sorting Algorithms",
+        "subtopic": "Worst Case Analysis"
+      },
+      "difficulty": "hard",
+      "explanation": "Merge Sort guarantees O(n log n) worst-case time complexity. Quick Sort's worst case is O(n²), though this is rare with good pivot selection.",
+      "source": "static"
+    },
+    {
+      "id": "q004",
+      "question": "What is the worst-case time complexity of Binary Search?",
+      "options": ["O(1)", "O(log n)", "O(n)", "O(n²)"],
+      "answer": 1,
+      "tags": {
+        "subject": "Algorithms",
+        "topic": "Searching Algorithms",
+        "subtopic": "Time Complexity"
+      },
+      "difficulty": "medium",
+      "explanation": "Binary Search has a worst-case time complexity of O(log n) as it divides the search space in half with each iteration.",
+      "source": "static"
+    },
+    {
+      "id": "q005",
+      "question": "Which searching algorithm requires the data to be sorted?",
+      "options": ["Linear Search", "Binary Search", "Hash Search", "Interpolation Search"],
+      "answer": 1,
+      "tags": {
+        "subject": "Algorithms",
+        "topic": "Searching Algorithms",
+        "subtopic": "Prerequisites"
+      },
+      "difficulty": "easy",
+      "explanation": "Binary Search requires the data to be sorted beforehand to work correctly by repeatedly dividing the search interval in half.",
+      "source": "static"
+    },
+    {
+      "id": "q006",
+      "question": "What is the time complexity of Linear Search in the worst case?",
+      "options": ["O(1)", "O(log n)", "O(n)", "O(n log n)"],
+      "answer": 2,
+      "tags": {
+        "subject": "Algorithms",
+        "topic": "Searching Algorithms",
+        "subtopic": "Linear Search"
+      },
+      "difficulty": "easy",
+      "explanation": "Linear Search has O(n) worst-case time complexity as it may need to check every element in the array.",
+      "source": "static"
+    },
+    {
+      "id": "q007",
+      "question": "Which graph traversal algorithm uses a queue?",
+      "options": ["Depth-First Search", "Breadth-First Search", "Dijkstra's Algorithm", "Prim's Algorithm"],
+      "answer": 1,
+      "tags": {
+        "subject": "Algorithms",
+        "topic": "Graph Algorithms",
+        "subtopic": "Traversal Methods"
+      },
+      "difficulty": "medium",
+      "explanation": "Breadth-First Search (BFS) uses a queue data structure to explore vertices level by level.",
+      "source": "static"
+    },
+    {
+      "id": "q008",
+      "question": "What data structure does Depth-First Search use?",
+      "options": ["Queue", "Stack", "Heap", "Tree"],
+      "answer": 1,
+      "tags": {
+        "subject": "Algorithms",
+        "topic": "Graph Algorithms",
+        "subtopic": "DFS Implementation"
+      },
+      "difficulty": "medium",
+      "explanation": "Depth-First Search (DFS) uses a stack data structure (or recursion which uses call stack) to explore as far as possible along each branch.",
+      "source": "static"
+    },
+    {
+      "id": "q009",
+      "question": "Which algorithm finds the shortest path in a weighted graph?",
+      "options": ["BFS", "DFS", "Dijkstra's Algorithm", "Kruskal's Algorithm"],
+      "answer": 2,
+      "tags": {
+        "subject": "Algorithms",
+        "topic": "Graph Algorithms",
+        "subtopic": "Shortest Path"
+      },
+      "difficulty": "hard",
+      "explanation": "Dijkstra's Algorithm finds the shortest path from a source vertex to all other vertices in a weighted graph with non-negative weights.",
+      "source": "static"
+    },
+    {
+      "id": "q010",
+      "question": "What is the primary purpose of indexing in databases?",
+      "options": ["Data encryption", "Faster data retrieval", "Data backup", "Data compression"],
+      "answer": 1,
+      "tags": {
+        "subject": "Database Concepts",
+        "topic": "Indexing",
+        "subtopic": "Performance Optimization"
+      },
+      "difficulty": "easy",
+      "explanation": "Indexing creates a data structure that improves the speed of data retrieval operations on a database table at the cost of additional storage space.",
+      "source": "static"
+    },
+    {
+      "id": "q011",
+      "question": "Which type of index allows duplicate values?",
+      "options": ["Primary Key", "Unique Index", "Non-unique Index", "Clustered Index"],
+      "answer": 2,
+      "tags": {
+        "subject": "Database Concepts",
+        "topic": "Indexing",
+        "subtopic": "Index Types"
+      },
+      "difficulty": "medium",
+      "explanation": "Non-unique indexes allow duplicate values in the indexed column(s), unlike unique indexes or primary keys which enforce uniqueness.",
+      "source": "static"
+    },
+    {
+      "id": "q012",
+      "question": "What is a clustered index?",
+      "options": [
+        "An index on multiple columns",
+        "An index that determines the physical order of data",
+        "An index with duplicate values",
+        "An index on primary key only"
+      ],
+      "answer": 1,
+      "tags": {
+        "subject": "Database Concepts",
+        "topic": "Indexing",
+        "subtopic": "Clustered vs Non-clustered"
+      },
+      "difficulty": "hard",
+      "explanation": "A clustered index determines the physical order of data in a table. A table can have only one clustered index.",
+      "source": "static"
+    },
+    {
+      "id": "q013",
+      "question": "Which data structure uses LIFO principle?",
+      "options": ["Queue", "Stack", "Array", "Linked List"],
+      "answer": 1,
+      "tags": {
+        "subject": "Database Concepts",
+        "topic": "Data Structures",
+        "subtopic": "Stack"
+      },
+      "difficulty": "easy",
+      "explanation": "Stack follows the Last-In-First-Out (LIFO) principle where the last element added is the first one to be removed.",
+      "source": "static"
+    },
+    {
+      "id": "q014",
+      "question": "Which data structure uses FIFO principle?",
+      "options": ["Stack", "Queue", "Heap", "Tree"],
+      "answer": 1,
+      "tags": {
+        "subject": "Database Concepts",
+        "topic": "Data Structures",
+        "subtopic": "Queue"
+      },
+      "difficulty": "easy",
+      "explanation": "Queue follows the First-In-First-Out (FIFO) principle where the first element added is the first one to be removed.",
+      "source": "static"
+    },
+    {
+      "id": "q015",
+      "question": "What is a hash table collision?",
+      "options": [
+        "Two keys having the same value",
+        "Two different keys hashing to the same index",
+        "Hash function returning null",
+        "Table running out of space"
+      ],
+      "answer": 1,
+      "tags": {
+        "subject": "Database Concepts",
+        "topic": "Data Structures",
+        "subtopic": "Hash Tables"
+      },
+      "difficulty": "medium",
+      "explanation": "A collision occurs when two different keys are hashed to the same index in a hash table. This can be resolved using chaining or open addressing.",
+      "source": "static"
+    },
+    {
+      "id": "q016",
+      "question": "What does ACID stand for in database transactions?",
+      "options": [
+        "Automatic, Consistent, Isolated, Durable",
+        "Atomicity, Consistency, Isolation, Durability",
+        "Applied, Controlled, Integrated, Delivered",
+        "Access, Control, Identity, Data"
+      ],
+      "answer": 1,
+      "tags": {
+        "subject": "Database Concepts",
+        "topic": "Transactions",
+        "subtopic": "ACID Properties"
+      },
+      "difficulty": "medium",
+      "explanation": "ACID properties ensure database transactions are processed reliably: Atomicity (all or nothing), Consistency (valid state), Isolation (concurrent execution), Durability (permanent).",
+      "source": "static"
+    },
+    {
+      "id": "q017",
+      "question": "Which ACID property ensures that a transaction is all-or-nothing?",
+      "options": ["Atomicity", "Consistency", "Isolation", "Durability"],
+      "answer": 0,
+      "tags": {
+        "subject": "Database Concepts",
+        "topic": "Transactions",
+        "subtopic": "Atomicity"
+      },
+      "difficulty": "easy",
+      "explanation": "Atomicity ensures that a transaction is treated as a single unit - either all operations succeed or all fail (all-or-nothing).",
+      "source": "static"
+    },
+    {
+      "id": "q018",
+      "question": "What is a deadlock in database systems?",
+      "options": [
+        "When a query takes too long",
+        "When two transactions wait for each other indefinitely",
+        "When database runs out of memory",
+        "When index is corrupted"
+      ],
+      "answer": 1,
+      "tags": {
+        "subject": "Database Concepts",
+        "topic": "Transactions",
+        "subtopic": "Concurrency Issues"
+      },
+      "difficulty": "hard",
+      "explanation": "A deadlock occurs when two or more transactions are waiting for each other to release locks, creating a circular wait condition.",
+      "source": "static"
+    },
+    {
+      "id": "q019",
+      "question": "Which SQL command is used to retrieve data from a database?",
+      "options": ["INSERT", "UPDATE", "SELECT", "DELETE"],
+      "answer": 2,
+      "tags": {
+        "subject": "SQL Queries",
+        "topic": "DQL Commands",
+        "subtopic": "SELECT"
+      },
+      "difficulty": "easy",
+      "explanation": "SELECT is the SQL command used to query and retrieve data from one or more tables in a database.",
+      "source": "static"
+    },
+    {
+      "id": "q020",
+      "question": "Which clause is used to filter results in a SELECT statement?",
+      "options": ["GROUP BY", "WHERE", "ORDER BY", "HAVING"],
+      "answer": 1,
+      "tags": {
+        "subject": "SQL Queries",
+        "topic": "DQL Commands",
+        "subtopic": "Filtering"
+      },
+      "difficulty": "easy",
+      "explanation": "The WHERE clause is used to filter rows based on specified conditions before grouping or aggregation.",
+      "source": "static"
+    },
+    {
+      "id": "q021",
+      "question": "What is the difference between WHERE and HAVING clauses?",
+      "options": [
+        "No difference, they are same",
+        "WHERE filters rows before grouping, HAVING filters groups after grouping",
+        "HAVING is faster than WHERE",
+        "WHERE is used with JOIN, HAVING with GROUP BY"
+      ],
+      "answer": 1,
+      "tags": {
+        "subject": "SQL Queries",
+        "topic": "DQL Commands",
+        "subtopic": "WHERE vs HAVING"
+      },
+      "difficulty": "medium",
+      "explanation": "WHERE filters individual rows before any grouping occurs, while HAVING filters groups after GROUP BY has been applied.",
+      "source": "static"
+    },
+    {
+      "id": "q022",
+      "question": "What is the result of an INNER JOIN?",
+      "options": [
+        "All records from both tables",
+        "Only matching records from both tables",
+        "All records from left table",
+        "All records from right table"
+      ],
+      "answer": 1,
+      "tags": {
+        "subject": "SQL Queries",
+        "topic": "JOIN Operations",
+        "subtopic": "INNER JOIN"
+      },
+      "difficulty": "medium",
+      "explanation": "INNER JOIN returns only the rows where there is a match in both tables based on the join condition.",
+      "source": "static"
+    },
+    {
+      "id": "q023",
+      "question": "Which JOIN returns all records from the left table?",
+      "options": ["INNER JOIN", "LEFT JOIN", "RIGHT JOIN", "FULL OUTER JOIN"],
+      "answer": 1,
+      "tags": {
+        "subject": "SQL Queries",
+        "topic": "JOIN Operations",
+        "subtopic": "LEFT JOIN"
+      },
+      "difficulty": "easy",
+      "explanation": "LEFT JOIN (or LEFT OUTER JOIN) returns all records from the left table and matching records from the right table. Non-matching right table records show NULL.",
+      "source": "static"
+    },
+    {
+      "id": "q024",
+      "question": "What does a CROSS JOIN produce?",
+      "options": [
+        "Only matching rows",
+        "Cartesian product of both tables",
+        "Union of both tables",
+        "Intersection of both tables"
+      ],
+      "answer": 1,
+      "tags": {
+        "subject": "SQL Queries",
+        "topic": "JOIN Operations",
+        "subtopic": "CROSS JOIN"
+      },
+      "difficulty": "hard",
+      "explanation": "CROSS JOIN produces the Cartesian product of two tables, meaning every row from the first table is combined with every row from the second table.",
+      "source": "static"
+    },
+    {
+      "id": "q025",
+      "question": "Which aggregate function returns the number of rows?",
+      "options": ["SUM()", "AVG()", "COUNT()", "MAX()"],
+      "answer": 2,
+      "tags": {
+        "subject": "SQL Queries",
+        "topic": "Aggregate Functions",
+        "subtopic": "COUNT"
+      },
+      "difficulty": "easy",
+      "explanation": "COUNT() returns the number of rows that match the specified criteria or the total number of rows in a table.",
+      "source": "static"
+    },
+    {
+      "id": "q026",
+      "question": "What does GROUP BY do in SQL?",
+      "options": [
+        "Sorts the results",
+        "Groups rows with same values into summary rows",
+        "Filters rows",
+        "Joins tables"
+      ],
+      "answer": 1,
+      "tags": {
+        "subject": "SQL Queries",
+        "topic": "Aggregate Functions",
+        "subtopic": "GROUP BY"
+      },
+      "difficulty": "medium",
+      "explanation": "GROUP BY groups rows that have the same values in specified columns into summary rows, often used with aggregate functions.",
+      "source": "static"
+    },
+    {
+      "id": "q027",
+      "question": "Which function returns the largest value in a column?",
+      "options": ["MIN()", "MAX()", "SUM()", "TOP()"],
+      "answer": 1,
+      "tags": {
+        "subject": "SQL Queries",
+        "topic": "Aggregate Functions",
+        "subtopic": "MAX/MIN"
+      },
+      "difficulty": "easy",
+      "explanation": "MAX() returns the largest value from the selected column.",
+      "source": "static"
+    },
+    {
+      "id": "q028",
+      "question": "In object-oriented programming, what is inheritance?",
+      "options": [
+        "Creating multiple instances of a class",
+        "A class acquiring properties of another class",
+        "Hiding implementation details",
+        "Grouping related functions"
+      ],
+      "answer": 1,
+      "tags": {
+        "subject": "Programming (Java/C++/Python)",
+        "topic": "OOP Concepts",
+        "subtopic": "Inheritance"
+      },
+      "difficulty": "easy",
+      "explanation": "Inheritance is a mechanism where a new class (child/derived class) acquires properties and behaviors from an existing class (parent/base class).",
+      "source": "static"
+    },
+    {
+      "id": "q029",
+      "question": "What is polymorphism in OOP?",
+      "options": [
+        "Having multiple constructors",
+        "Ability to take multiple forms",
+        "Creating multiple objects",
+        "Using multiple classes"
+      ],
+      "answer": 1,
+      "tags": {
+        "subject": "Programming (Java/C++/Python)",
+        "topic": "OOP Concepts",
+        "subtopic": "Polymorphism"
+      },
+      "difficulty": "medium",
+      "explanation": "Polymorphism allows objects to take multiple forms. It enables a single interface to represent different underlying data types or classes.",
+      "source": "static"
+    },
+    {
+      "id": "q030",
+      "question": "What is encapsulation in OOP?",
+      "options": [
+        "Hiding internal state and requiring all interaction through methods",
+        "Creating new classes from existing ones",
+        "Ability to take multiple forms",
+        "Grouping related objects"
+      ],
+      "answer": 0,
+      "tags": {
+        "subject": "Programming (Java/C++/Python)",
+        "topic": "OOP Concepts",
+        "subtopic": "Encapsulation"
+      },
+      "difficulty": "medium",
+      "explanation": "Encapsulation is the bundling of data and methods that operate on that data within a single unit, hiding internal state from the outside.",
+      "source": "static"
+    },
+    {
+      "id": "q031",
+      "question": "What is abstraction in OOP?",
+      "options": [
+        "Creating instances of classes",
+        "Hiding complex implementation details and showing only essential features",
+        "Inheriting properties from parent class",
+        "Having multiple methods with same name"
+      ],
+      "answer": 1,
+      "tags": {
+        "subject": "Programming (Java/C++/Python)",
+        "topic": "OOP Concepts",
+        "subtopic": "Abstraction"
+      },
+      "difficulty": "medium",
+      "explanation": "Abstraction means hiding complex implementation details and showing only the necessary features of an object.",
+      "source": "static"
+    },
+    {
+      "id": "q032",
+      "question": "What is a constructor in OOP?",
+      "options": [
+        "A method that destroys objects",
+        "A special method called when object is created",
+        "A method that returns a value",
+        "A static method"
+      ],
+      "answer": 1,
+      "tags": {
+        "subject": "Programming (Java/C++/Python)",
+        "topic": "Classes and Objects",
+        "subtopic": "Constructors"
+      },
+      "difficulty": "easy",
+      "explanation": "A constructor is a special method automatically called when an object of a class is created, typically used to initialize object properties.",
+      "source": "static"
+    },
+    {
+      "id": "q033",
+      "question": "What is method overloading?",
+      "options": [
+        "Having multiple methods with same name but different parameters",
+        "Overriding parent class method",
+        "Using too many methods",
+        "Creating static methods"
+      ],
+      "answer": 0,
+      "tags": {
+        "subject": "Programming (Java/C++/Python)",
+        "topic": "Classes and Objects",
+        "subtopic": "Method Overloading"
+      },
+      "difficulty": "medium",
+      "explanation": "Method overloading allows multiple methods with the same name but different parameter lists (different number or types of parameters).",
+      "source": "static"
+    },
+    {
+      "id": "q034",
+      "question": "What is the difference between an abstract class and an interface?",
+      "options": [
+        "No difference",
+        "Abstract class can have implementation, interface cannot",
+        "Interface can have constructors, abstract class cannot",
+        "Abstract class is faster"
+      ],
+      "answer": 1,
+      "tags": {
+        "subject": "Programming (Java/C++/Python)",
+        "topic": "Classes and Objects",
+        "subtopic": "Abstract Classes"
+      },
+      "difficulty": "hard",
+      "explanation": "An abstract class can have both abstract and concrete methods with implementation, while a traditional interface only has method signatures (though Java 8+ allows default methods).",
+      "source": "static"
+    },
+    {
+      "id": "q035",
+      "question": "What does the pandas DataFrame.head() method do in Python?",
+      "options": [
+        "Returns the last 5 rows",
+        "Returns the first 5 rows",
+        "Returns column headers",
+        "Returns summary statistics"
+      ],
+      "answer": 1,
+      "tags": {
+        "subject": "Data Analytics (Python/R)",
+        "topic": "Pandas Basics",
+        "subtopic": "DataFrames"
+      },
+      "difficulty": "easy",
+      "explanation": "The head() method returns the first n rows (default 5) of a DataFrame, useful for quickly testing if your object has the right type of data.",
+      "source": "static"
+    },
+    {
+      "id": "q036",
+      "question": "Which Python library is primarily used for data visualization?",
+      "options": ["NumPy", "Pandas", "Matplotlib", "Scikit-learn"],
+      "answer": 2,
+      "tags": {
+        "subject": "Data Analytics (Python/R)",
+        "topic": "Visualization",
+        "subtopic": "Matplotlib"
+      },
+      "difficulty": "easy",
+      "explanation": "Matplotlib is the primary Python library for creating static, animated, and interactive visualizations.",
+      "source": "static"
+    },
+    {
+      "id": "q037",
+      "question": "What is NumPy primarily used for?",
+      "options": [
+        "Data visualization",
+        "Numerical computing and array operations",
+        "Machine learning",
+        "Web scraping"
+      ],
+      "answer": 1,
+      "tags": {
+        "subject": "Data Analytics (Python/R)",
+        "topic": "NumPy",
+        "subtopic": "Array Operations"
+      },
+      "difficulty": "easy",
+      "explanation": "NumPy is a fundamental package for scientific computing in Python, providing support for large multi-dimensional arrays and matrices.",
+      "source": "static"
+    },
+    {
+      "id": "q038",
+      "question": "Which Pandas method is used to handle missing values?",
+      "options": ["dropna()", "fillna()", "isnull()", "All of the above"],
+      "answer": 3,
+      "tags": {
+        "subject": "Data Analytics (Python/R)",
+        "topic": "Pandas Basics",
+        "subtopic": "Missing Data"
+      },
+      "difficulty": "medium",
+      "explanation": "dropna() removes missing values, fillna() fills them with specified values, and isnull() detects them. All are used for handling missing data.",
+      "source": "static"
+    },
+    {
+      "id": "q039",
+      "question": "What does the groupby() function do in Pandas?",
+      "options": [
+        "Sorts the DataFrame",
+        "Groups rows based on column values for aggregation",
+        "Removes duplicates",
+        "Filters rows"
+      ],
+      "answer": 1,
+      "tags": {
+        "subject": "Data Analytics (Python/R)",
+        "topic": "Pandas Basics",
+        "subtopic": "Aggregation"
+      },
+      "difficulty": "medium",
+      "explanation": "groupby() groups rows that have the same values in specified columns, often used with aggregate functions like sum(), mean(), etc.",
+      "source": "static"
+    },
+    {
+      "id": "q040",
+      "question": "Which visualization library is built on top of Matplotlib?",
+      "options": ["Plotly", "Seaborn", "Bokeh", "D3.js"],
+      "answer": 1,
+      "tags": {
+        "subject": "Data Analytics (Python/R)",
+        "topic": "Visualization",
+        "subtopic": "Seaborn"
+      },
+      "difficulty": "medium",
+      "explanation": "Seaborn is built on top of Matplotlib and provides a high-level interface for drawing attractive statistical graphics.",
+      "source": "static"
+    },
+    {
+      "id": "q041",
+      "question": "What is the purpose of the train_test_split function?",
+      "options": [
+        "To clean data",
+        "To split data into training and testing sets",
+        "To visualize data",
+        "To normalize data"
+      ],
+      "answer": 1,
+      "tags": {
+        "subject": "Data Analytics (Python/R)",
+        "topic": "Machine Learning Basics",
+        "subtopic": "Data Splitting"
+      },
+      "difficulty": "easy",
+      "explanation": "train_test_split is used to split datasets into training and testing sets for model evaluation, typically from scikit-learn.",
+      "source": "static"
+    },
+    {
+      "id": "q042",
+      "question": "Which layer of the OSI model is responsible for end-to-end communication?",
+      "options": ["Network Layer", "Transport Layer", "Session Layer", "Application Layer"],
+      "answer": 1,
+      "tags": {
+        "subject": "Networking Concepts",
+        "topic": "OSI Model",
+        "subtopic": "Layer Functions"
+      },
+      "difficulty": "medium",
+      "explanation": "The Transport Layer (Layer 4) is responsible for end-to-end communication, error recovery, and flow control between devices.",
+      "source": "static"
+    },
+    {
+      "id": "q043",
+      "question": "What is the primary function of the Network Layer?",
+      "options": [
+        "Physical transmission",
+        "Routing and logical addressing",
+        "Error detection",
+        "Session management"
+      ],
+      "answer": 1,
+      "tags": {
+        "subject": "Networking Concepts",
+        "topic": "OSI Model",
+        "subtopic": "Network Layer"
+      },
+      "difficulty": "medium",
+      "explanation": "The Network Layer (Layer 3) handles routing of data packets and logical addressing (IP addresses).",
+      "source": "static"
+    },
+    {
+      "id": "q044",
+      "question": "Which OSI layer is responsible for data encryption?",
+      "options": ["Application Layer", "Presentation Layer", "Session Layer", "Transport Layer"],
+      "answer": 1,
+      "tags": {
+        "subject": "Networking Concepts",
+        "topic": "OSI Model",
+        "subtopic": "Presentation Layer"
+      },
+      "difficulty": "hard",
+      "explanation": "The Presentation Layer (Layer 6) handles data encryption, decryption, compression, and formatting.",
+      "source": "static"
+    },
+    {
+      "id": "q045",
+      "question": "What is the default port number for HTTP?",
+      "options": ["21", "22", "80", "443"],
+      "answer": 2,
+      "tags": {
+        "subject": "Networking Concepts",
+        "topic": "Protocols",
+        "subtopic": "HTTP"
+      },
+      "difficulty": "easy",
+      "explanation": "HTTP (Hypertext Transfer Protocol) uses port 80 as its default port for communication.",
+      "source": "static"
+    },
+    {
+      "id": "q046",
+      "question": "What is the default port number for HTTPS?",
+      "options": ["80", "443", "8080", "22"],
+      "answer": 1,
+      "tags": {
+        "subject": "Networking Concepts",
+        "topic": "Protocols",
+        "subtopic": "HTTPS"
+      },
+      "difficulty": "easy",
+      "explanation": "HTTPS (HTTP Secure) uses port 443 as its default port for secure, encrypted communication.",
+      "source": "static"
+    },
+    {
+      "id": "q047",
+      "question": "Which protocol is used for secure file transfer?",
+      "options": ["FTP", "HTTP", "SFTP", "SMTP"],
+      "answer": 2,
+      "tags": {
+        "subject": "Networking Concepts",
+        "topic": "Protocols",
+        "subtopic": "File Transfer"
+      },
+      "difficulty": "medium",
+      "explanation": "SFTP (SSH File Transfer Protocol) provides secure file transfer over SSH, encrypting both authentication and data transfer.",
+      "source": "static"
+    },
+    {
+      "id": "q048",
+      "question": "What does TCP stand for?",
+      "options": [
+        "Transfer Control Protocol",
+        "Transmission Control Protocol",
+        "Transport Connection Protocol",
+        "Technical Communication Protocol"
+      ],
+      "answer": 1,
+      "tags": {
+        "subject": "Networking Concepts",
+        "topic": "TCP/IP",
+        "subtopic": "TCP Basics"
+      },
+      "difficulty": "easy",
+      "explanation": "TCP stands for Transmission Control Protocol, a connection-oriented protocol that ensures reliable data delivery.",
+      "source": "static"
+    },
+    {
+      "id": "q049",
+      "question": "What is the main difference between TCP and UDP?",
+      "options": [
+        "TCP is faster than UDP",
+        "TCP is connection-oriented, UDP is connectionless",
+        "UDP is more reliable than TCP",
+        "No difference"
+      ],
+      "answer": 1,
+      "tags": {
+        "subject": "Networking Concepts",
+        "topic": "TCP/IP",
+        "subtopic": "TCP vs UDP"
+      },
+      "difficulty": "medium",
+      "explanation": "TCP is connection-oriented and ensures reliable, ordered delivery, while UDP is connectionless and faster but doesn't guarantee delivery.",
+      "source": "static"
+    },
+    {
+      "id": "q050",
+      "question": "What does CIA stand for in information security?",
+      "options": [
+        "Control, Integration, Authorization",
+        "Confidentiality, Integrity, Availability",
+        "Certification, Identification, Authentication",
+        "Cryptography, Inspection, Analysis"
+      ],
+      "answer": 1,
+      "tags": {
+        "subject": "Information & Cyber Security",
+        "topic": "Security Fundamentals",
+        "subtopic": "CIA Triad"
+      },
+      "difficulty": "easy",
+      "explanation": "The CIA Triad stands for Confidentiality, Integrity, and Availability - the three fundamental principles of information security.",
+      "source": "static"
+    },
+    {
+      "id": "q051",
+      "question": "Which CIA principle ensures data is not modified by unauthorized users?",
+      "options": ["Confidentiality", "Integrity", "Availability", "Authentication"],
+      "answer": 1,
+      "tags": {
+        "subject": "Information & Cyber Security",
+        "topic": "Security Fundamentals",
+        "subtopic": "Integrity"
+      },
+      "difficulty": "medium",
+      "explanation": "Integrity ensures that data remains accurate and unaltered by unauthorized parties.",
+      "source": "static"
+    },
+    {
+      "id": "q052",
+      "question": "What is the purpose of encryption?",
+      "options": [
+        "To compress data",
+        "To convert plaintext into ciphertext to protect confidentiality",
+        "To authenticate users",
+        "To detect viruses"
+      ],
+      "answer": 1,
+      "tags": {
+        "subject": "Information & Cyber Security",
+        "topic": "Cryptography",
+        "subtopic": "Encryption"
+      },
+      "difficulty": "easy",
+      "explanation": "Encryption converts readable plaintext into unreadable ciphertext to protect data confidentiality.",
+      "source": "static"
+    },
+    {
+      "id": "q053",
+      "question": "What is the difference between symmetric and asymmetric encryption?",
+      "options": [
+        "Symmetric uses same key for encryption/decryption, asymmetric uses different keys",
+        "Symmetric is slower than asymmetric",
+        "Asymmetric cannot be decrypted",
+        "No difference"
+      ],
+      "answer": 0,
+      "tags": {
+        "subject": "Information & Cyber Security",
+        "topic": "Cryptography",
+        "subtopic": "Encryption Types"
+      },
+      "difficulty": "hard",
+      "explanation": "Symmetric encryption uses the same key for both encryption and decryption, while asymmetric uses a public key for encryption and a private key for decryption.",
+      "source": "static"
+    },
+    {
+      "id": "q054",
+      "question": "What type of attack involves overwhelming a system with traffic?",
+      "options": ["Phishing", "DDoS", "SQL Injection", "Cross-Site Scripting"],
+      "answer": 1,
+      "tags": {
+        "subject": "Information & Cyber Security",
+        "topic": "Cyber Attacks",
+        "subtopic": "DDoS"
+      },
+      "difficulty": "easy",
+      "explanation": "DDoS (Distributed Denial of Service) attack overwhelms a system with traffic from multiple sources, making it unavailable to legitimate users.",
+      "source": "static"
+    },
+    {
+      "id": "q055",
+      "question": "What is phishing?",
+      "options": [
+        "A type of virus",
+        "Tricking users into revealing sensitive information",
+        "Overwhelming server with requests",
+        "Injecting malicious code"
+      ],
+      "answer": 1,
+      "tags": {
+        "subject": "Information & Cyber Security",
+        "topic": "Cyber Attacks",
+        "subtopic": "Social Engineering"
+      },
+      "difficulty": "easy",
+      "explanation": "Phishing is a social engineering attack where attackers impersonate legitimate entities to trick users into revealing sensitive information.",
+      "source": "static"
+    },
+    {
+      "id": "q056",
+      "question": "What is SQL injection?",
+      "options": [
+        "Injecting viruses into database",
+        "Inserting malicious SQL code to manipulate database",
+        "Encrypting database",
+        "Backing up database"
+      ],
+      "answer": 1,
+      "tags": {
+        "subject": "Information & Cyber Security",
+        "topic": "Cyber Attacks",
+        "subtopic": "Application Attacks"
+      },
+      "difficulty": "medium",
+      "explanation": "SQL injection is an attack where malicious SQL code is inserted into application queries to manipulate or access the database.",
+      "source": "static"
+    },
+    {
+      "id": "q057",
+      "question": "What is a firewall?",
+      "options": [
+        "Anti-virus software",
+        "Network security system that monitors and controls traffic",
+        "Data backup system",
+        "Encryption tool"
+      ],
+      "answer": 1,
+      "tags": {
+        "subject": "Information & Cyber Security",
+        "topic": "Security Tools",
+        "subtopic": "Firewall"
+      },
+      "difficulty": "easy",
+      "explanation": "A firewall is a network security system that monitors and controls incoming and outgoing network traffic based on predetermined security rules.",
+      "source": "static"
+    },
+    {
+      "id": "q058",
+      "question": "What is ETL in data warehousing?",
+      "options": [
+        "Error Testing Logic",
+        "Extract, Transform, Load",
+        "Encryption Transfer Layer",
+        "Entity Transaction Log"
+      ],
+      "answer": 1,
+      "tags": {
+        "subject": "Data Warehousing",
+        "topic": "ETL Process",
+        "subtopic": "Data Extraction"
+      },
+      "difficulty": "easy",
+      "explanation": "ETL stands for Extract, Transform, Load - the process of extracting data from sources, transforming it to fit business needs, and loading it into a data warehouse.",
+      "source": "static"
+    },
+    {
+      "id": "q059",
+      "question": "Which phase of ETL involves data cleaning and formatting?",
+      "options": ["Extract", "Transform", "Load", "All of above"],
+      "answer": 1,
+      "tags": {
+        "subject": "Data Warehousing",
+        "topic": "ETL Process",
+        "subtopic": "Transform Phase"
+      },
+      "difficulty": "medium",
+      "explanation": "The Transform phase involves cleaning, formatting, aggregating, and applying business rules to prepare data for loading into the warehouse.",
+      "source": "static"
+    },
+    {
+      "id": "q060",
+      "question": "What is the purpose of the Load phase in ETL?",
+      "options": [
+        "Extract data from sources",
+        "Clean and format data",
+        "Insert transformed data into target warehouse",
+        "Analyze data"
+      ],
+      "answer": 2,
+      "tags": {
+        "subject": "Data Warehousing",
+        "topic": "ETL Process",
+        "subtopic": "Load Phase"
+      },
+      "difficulty": "easy",
+      "explanation": "The Load phase inserts the transformed data into the target data warehouse or database.",
+      "source": "static"
+    },
+    {
+      "id": "q061",
+      "question": "What is a data mart in data warehousing?",
+      "options": [
+        "A type of database",
+        "A subset of data warehouse for specific department",
+        "A data cleaning tool",
+        "A backup storage system"
+      ],
+      "answer": 1,
+      "tags": {
+        "subject": "Data Warehousing",
+        "topic": "Data Warehouse Architecture",
+        "subtopic": "Data Mart"
+      },
+      "difficulty": "medium",
+      "explanation": "A data mart is a subset of a data warehouse that contains data specific to a particular business unit, department, or subject area.",
+      "source": "static"
+    },
+    {
+      "id": "q062",
+      "question": "What is a fact table in a data warehouse?",
+      "options": [
+        "A table containing descriptive attributes",
+        "A table containing measurable, quantitative data",
+        "A backup table",
+        "A temporary table"
+      ],
+      "answer": 1,
+      "tags": {
+        "subject": "Data Warehousing",
+        "topic": "Data Warehouse Architecture",
+        "subtopic": "Star Schema"
+      },
+      "difficulty": "medium",
+      "explanation": "A fact table contains measurable, quantitative data (facts) about business processes, such as sales amounts or quantities.",
+      "source": "static"
+    },
+    {
+      "id": "q063",
+      "question": "What is a dimension table?",
+      "options": [
+        "A table containing measurable data",
+        "A table containing descriptive attributes",
+        "A backup table",
+        "An index table"
+      ],
+      "answer": 1,
+      "tags": {
+        "subject": "Data Warehousing",
+        "topic": "Data Warehouse Architecture",
+        "subtopic": "Dimension Tables"
+      },
+      "difficulty": "medium",
+      "explanation": "A dimension table contains descriptive attributes (dimensions) that provide context to facts, such as product names, dates, or customer information.",
+      "source": "static"
+    },
+    {
+      "id": "q064",
+      "question": "What is a star schema?",
+      "options": [
+        "A database backup strategy",
+        "A schema with fact table at center connected to dimension tables",
+        "An indexing strategy",
+        "A security protocol"
+      ],
+      "answer": 1,
+      "tags": {
+        "subject": "Data Warehousing",
+        "topic": "Schema Design",
+        "subtopic": "Star Schema"
+      },
+      "difficulty": "hard",
+      "explanation": "A star schema is a data warehouse schema where a central fact table is surrounded by dimension tables, resembling a star shape.",
+      "source": "static"
+    },
+    {
+      "id": "q065",
+      "question": "What is the difference between star and snowflake schema?",
+      "options": [
+        "No difference",
+        "Snowflake has normalized dimension tables, star has denormalized",
+        "Star is faster",
+        "Snowflake doesn't use fact tables"
+      ],
+      "answer": 1,
+      "tags": {
+        "subject": "Data Warehousing",
+        "topic": "Schema Design",
+        "subtopic": "Snowflake Schema"
+      },
+      "difficulty": "hard",
+      "explanation": "Snowflake schema has normalized dimension tables (split into multiple related tables), while star schema has denormalized dimensions.",
+      "source": "static"
+    },
+    {
+      "id": "q066",
+      "question": "Which command in shell scripting is used to display the current directory?",
+      "options": ["cd", "ls", "pwd", "dir"],
+      "answer": 2,
+      "tags": {
+        "subject": "Shell Programming",
+        "topic": "Basic Commands",
+        "subtopic": "Directory Navigation"
+      },
+      "difficulty": "easy",
+      "explanation": "pwd (Print Working Directory) displays the full path of the current directory in shell scripting.",
+      "source": "static"
+    },
+    {
+      "id": "q067",
+      "question": "Which command is used to list files and directories?",
+      "options": ["pwd", "cd", "ls", "mkdir"],
+      "answer": 2,
+      "tags": {
+        "subject": "Shell Programming",
+        "topic": "Basic Commands",
+        "subtopic": "File Operations"
+      },
+      "difficulty": "easy",
+      "explanation": "ls (list) command is used to list files and directories in the current or specified directory.",
+      "source": "static"
+    },
+    {
+      "id": "q068",
+      "question": "Which command is used to change directories in shell?",
+      "options": ["pwd", "cd", "ls", "mv"],
+      "answer": 1,
+      "tags": {
+        "subject": "Shell Programming",
+        "topic": "Basic Commands",
+        "subtopic": "Directory Navigation"
+      },
+      "difficulty": "easy",
+      "explanation": "cd (change directory) command is used to navigate between directories in the shell.",
+      "source": "static"
+    },
+    {
+      "id": "q069",
+      "question": "Which shell scripting loop executes at least once?",
+      "options": ["for loop", "while loop", "do-while loop", "until loop"],
+      "answer": 3,
+      "tags": {
+        "subject": "Shell Programming",
+        "topic": "Control Structures",
+        "subtopic": "Loops"
+      },
+      "difficulty": "medium",
+      "explanation": "The until loop (similar to do-while) executes the code block at least once before checking the condition.",
+      "source": "static"
+    },
+    {
+      "id": "q070",
+      "question": "What is the purpose of the grep command?",
+      "options": [
+        "To delete files",
+        "To search for patterns in files",
+        "To copy files",
+        "To create directories"
+      ],
+      "answer": 1,
+      "tags": {
+        "subject": "Shell Programming",
+        "topic": "Text Processing",
+        "subtopic": "grep"
+      },
+      "difficulty": "medium",
+      "explanation": "grep (Global Regular Expression Print) searches for patterns in files and prints matching lines.",
+      "source": "static"
+    },
+    {
+      "id": "q071",
+      "question": "What does the pipe (|) operator do in shell scripting?",
+      "options": [
+        "Logical OR",
+        "Sends output of one command as input to another",
+        "Background execution",
+        "Conditional execution"
+      ],
+      "answer": 1,
+      "tags": {
+        "subject": "Shell Programming",
+        "topic": "Operators",
+        "subtopic": "Pipe"
+      },
+      "difficulty": "medium",
+      "explanation": "The pipe operator (|) sends the output of one command as input to another command, enabling command chaining.",
+      "source": "static"
+    },
+    {
+      "id": "q072",
+      "question": "What is the purpose of chmod command?",
+      "options": [
+        "Change file ownership",
+        "Change file permissions",
+        "Change directory",
+        "Change file name"
+      ],
+      "answer": 1,
+      "tags": {
+        "subject": "Shell Programming",
+        "topic": "File Management",
+        "subtopic": "Permissions"
+      },
+      "difficulty": "medium",
+      "explanation": "chmod (change mode) is used to change the file or directory permissions (read, write, execute).",
+      "source": "static"
+    }
+  ]
+}

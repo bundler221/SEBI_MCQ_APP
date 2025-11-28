@@ -1,0 +1,68 @@
+{
+  "project_info": {
+    "project_number": "1069168551778",
+    "project_id": "mcq-practice-app",
+    "storage_bucket": "mcq-practice-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1069168551778:android:7bd327a75bf370e36a2e3b",
+        "android_client_info": {
+          "package_name": "com.example.flutter_app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1069168551778-bkddd28lfof4mdjnmrg1cgfanco4kapt.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCahqTcIKjQAQZq1x2Sf5h5ydqqildDTt0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1069168551778-bkddd28lfof4mdjnmrg1cgfanco4kapt.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1069168551778:android:544aa936bdda8c6a6a2e3b",
+        "android_client_info": {
+          "package_name": "com.mohit.mcqpractice"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1069168551778-bkddd28lfof4mdjnmrg1cgfanco4kapt.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCahqTcIKjQAQZq1x2Sf5h5ydqqildDTt0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1069168551778-bkddd28lfof4mdjnmrg1cgfanco4kapt.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

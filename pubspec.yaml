@@ -1,0 +1,70 @@
+name: flutter_app
+
+description: Offline-first MCQ practice application with Firebase integration
+
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # State Management
+  flutter_riverpod: ^2.5.1
+
+  # Local Database
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+
+  # Code Generation
+  freezed_annotation: ^2.4.1
+  json_annotation: ^4.8.1
+
+  # Network
+  dio: ^5.4.0
+  connectivity_plus: ^5.0.2
+
+  # Firebase
+  firebase_core: ^3.6.0
+  firebase_auth: ^5.3.1
+  cloud_firestore: ^5.4.4
+  intl: ^0.19.0
+  firebase_analytics: ^11.3.3
+
+  # Google Sign-In
+  google_sign_in: ^6.2.1
+
+  # Utilities
+  uuid: ^4.3.3
+
+  # ✅ ADD AppLovin MAX SDK
+  applovin_max: ^3.11.0
+
+  # ❌ REMOVE Google Mobile Ads
+  # google_mobile_ads: ^5.1.0
+
+  # Storage for ad frequency
+  shared_preferences: ^2.2.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^3.0.1
+
+  # Code Generators
+  hive_generator: ^2.0.1
+  build_runner: ^2.4.8
+  freezed: ^2.4.6
+  json_serializable: ^6.7.1
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/data/questions.json
+    - assets/images/placeholder.png
